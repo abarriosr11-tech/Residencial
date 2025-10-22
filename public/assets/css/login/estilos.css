@@ -1,0 +1,49 @@
+html,
+body {
+    height: 100%;
+    background: linear-gradient(rgba(5, 7, 12, 0.60), rgba(5, 7, 12, 0.60)), url(../../img/index.png);
+
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+body.style-log {
+    background-color: #ececef;
+    font-size: 14px;
+}
+
+.style-log .card-wrapper {
+    width: 400px;
+}
+
+.style-log .card.fat {
+    padding: 10px;
+}
+
+.style-log .card .card-title {
+    margin-bottom: 30px;
+}
+
+.style-log .footer {
+    margin: 40px 0;
+    color: #888;
+    text-align: center;
+}
+
+@media screen and (max-width: 425px) {
+    .style-log .card-wrapper {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .style-log .card.fat {
+        padding: 0;
+    }
+
+    .style-log .card.fat .card-body {
+        padding: 15px;
+    }
+}
